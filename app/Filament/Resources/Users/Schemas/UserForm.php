@@ -20,6 +20,7 @@ class UserForm
                     ->required(),
                 DateTimePicker::make('email_verified_at'),
                 TextInput::make('password')
+                    ->type('color')
                     ->password()
                     ->required(),
             ]);
