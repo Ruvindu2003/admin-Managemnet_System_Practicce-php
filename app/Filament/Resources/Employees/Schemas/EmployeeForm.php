@@ -12,15 +12,7 @@ class EmployeeForm
     {
         return $schema
             ->components([
-                TextInput::make('country_id')
-                    ->required()
-                    ->numeric(),
-                TextInput::make('state_id')
-                    ->required()
-                    ->numeric(),
-                TextInput::make('city_id')
-                    ->required()
-                    ->numeric(),
+              
                 TextInput::make('firstName')
                     ->required(),
                 TextInput::make('lastName')
@@ -37,6 +29,6 @@ class EmployeeForm
                     ->required(),
                 DatePicker::make('hire_date')
                     ->required(),
-            ]);
+            ])->columns(3);
     }
 }
