@@ -5,7 +5,9 @@ namespace App\Filament\Resources\Cities;
 use App\Filament\Resources\Cities\Pages\CreateCity;
 use App\Filament\Resources\Cities\Pages\EditCity;
 use App\Filament\Resources\Cities\Pages\ListCities;
+use App\Filament\Resources\Cities\Pages\ViewCity;
 use App\Filament\Resources\Cities\Schemas\CityForm;
+use App\Filament\Resources\Cities\Schemas\CityInfolist;
 use App\Filament\Resources\Cities\Tables\CitiesTable;
 use App\Models\City;
 use BackedEnum;
@@ -27,6 +29,11 @@ class CityResource extends Resource
         return CityForm::configure($schema);
     }
 
+    public static function infolist(Schema $schema): Schema
+    {
+        return CityInfolist::configure($schema);
+    }
+
     public static function table(Table $table): Table
     {
         return CitiesTable::configure($table);
@@ -44,6 +51,7 @@ class CityResource extends Resource
         return [
             'index' => ListCities::route('/'),
             'create' => CreateCity::route('/create'),
+            'view' => ViewCity::route('/{record}'),
             'edit' => EditCity::route('/{record}/edit'),
         ];
     }

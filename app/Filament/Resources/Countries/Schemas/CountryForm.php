@@ -2,9 +2,8 @@
 
 namespace App\Filament\Resources\Countries\Schemas;
 
-use Filament\Schemas\Schema;
 use Filament\Forms\Components\TextInput;
-
+use Filament\Schemas\Schema;
 
 class CountryForm
 {
@@ -13,7 +12,7 @@ class CountryForm
         return $schema
             ->components([
                 TextInput::make('name')
-                //
+                    ->required(),
             ]);
     }
 }
