@@ -20,7 +20,15 @@ class StateResource extends Resource
 {
     protected static ?string $model = State::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedMap;
+   
+
+
+    protected static string|null $navigationLabel = 'States';
+
+    protected static string|null $modelLabel = ' State';
+
+    protected static string|\UnitEnum|null $navigationGroup = 'System Management';
 
     protected static ?string $recordTitleAttribute = 'ok';
 

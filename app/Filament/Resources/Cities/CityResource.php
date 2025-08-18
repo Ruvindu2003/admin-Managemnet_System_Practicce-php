@@ -20,7 +20,16 @@ class CityResource extends Resource
 {
     protected static ?string $model = City::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = "heroicon-o-building-office";
+
+    
+    protected static string|null $navigationLabel = 'City';
+
+    protected static string|null $modelLabel = 'Employee City';
+
+    protected static string|\UnitEnum|null $navigationGroup = 'System Management';
+
+    protected static ?int $navigationSort = 3;
 
     protected static ?string $recordTitleAttribute = 'ok';
 

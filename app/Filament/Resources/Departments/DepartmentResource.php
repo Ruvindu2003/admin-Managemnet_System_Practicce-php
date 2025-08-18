@@ -20,7 +20,17 @@ class DepartmentResource extends Resource
 {
     protected static ?string $model = Department::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBuildingOffice;
+
+
+    protected static string|null $navigationLabel = 'Departments';
+
+    protected static string|null $modelLabel = 'Employee Department';
+
+    protected static string|\UnitEnum|null $navigationGroup = 'System Management';
+
+    protected static ?int $navigationSort = 4;
+
 
     protected static ?string $recordTitleAttribute = 'ok';
 
