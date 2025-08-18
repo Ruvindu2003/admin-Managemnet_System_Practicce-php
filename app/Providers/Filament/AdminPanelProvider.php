@@ -33,8 +33,13 @@ class AdminPanelProvider extends PanelProvider
         ->emailVerification()
         ->profile()
             ->colors([
-                'primary' => Color::Teal,
-            ])->font('Roboto')
+                 'danger' => Color::Rose,
+            'gray' => Color::Gray,
+            'info' => Color::Blue,
+            'primary' => Color::Indigo,
+            'success' => Color::Emerald,
+            'warning' => Color::Orange,
+            ]) ->font('Poppins')
             ->brandName('Booking Management System ')
             ->favicon(asset('images/favicon.png'))
             ->viteTheme('resources/css/filament/admin/theme.css')
